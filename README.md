@@ -1,3 +1,5 @@
+<a href="https://www.buymeacoffee.com/deathvenom_qvp"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="41" width="174"></a>
+
 # ESPHome Device Scan
 
 <p align="center"><img src="docs/img/vibe-coded.svg" alt="VIBE CODED TO THE MAX" width="720"></p>
