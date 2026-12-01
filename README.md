@@ -169,6 +169,16 @@ app/
 Collaborators are constructor-injected throughout, so the whole pipeline runs in
 tests against a fake Home Assistant and a temp directory — no network, no clock.
 
+## Credits
+
+Built on these projects. Thank you to their authors and communities.
+
+- [Home Assistant](https://www.home-assistant.io): runs the add-on, and its
+  [base-python images](https://github.com/home-assistant/docker-base) (Apache-2.0) are the container base.
+- [ESPHome](https://esphome.io): the device configs this add-on finds, reads and generates.
+- [aiohttp](https://github.com/aio-libs/aiohttp) (Apache-2.0): the web panel and Home Assistant API client.
+- [ruamel.yaml](https://sourceforge.net/projects/ruamel-yaml/) (MIT): reads and patches ESPHome YAML without disturbing the rest of the file.
+
 ## License
 
 [CC BY-NC-SA 4.0](LICENSE): free for anyone to use, share and modify for
